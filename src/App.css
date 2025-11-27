@@ -1,2 +1,123 @@
-main {
+/* Main container */
+body, html {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Center content */
+div {
+  text-align: center;
+  padding-top: 30px;
+}
+
+/* Input */
+input {
+  padding: 12px 14px;
+  width: 250px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.25);
+  transition: 0.2s;
+}
+
+input:focus {
+  background: white;
+  transform: scale(1.02);
+}
+
+/* Button */
+button {
+  padding: 12px 18px;
+  margin-left: 10px;
+  border-radius: 12px;
+  border: none;
+  background: #ffb100;
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  background: #ffa600;
+  transform: scale(1.05);
+}
+
+/* Error message */
+.error {
+  color: #ff3333;
+  font-size: 18px;
+  background: rgba(255, 0, 0, 0.2);
+  padding: 8px;
+  border-radius: 10px;
+  margin-top: 15px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Loading text */
+.loading {
+  color: white;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* Weather Card */
+.weather-card {
+  margin: 20px auto;
+  padding: 20px;
+  width: 320px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+  color: white;
+  animation: fade-in 0.5s ease;
+}
+
+/* City name */
+.weather-card h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Temperature */
+.weather-card h2 {
+  font-size: 45px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* Condition */
+.condition {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Details */
+.details p {
+  margin: 6px 0;
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+/* Card animation */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
